@@ -1,0 +1,19 @@
+{
+  "name": "fanoutrelay-cloudflare-worker-example",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cloudflare Worker quickstart for FanoutRelay.",
+  "license": "MIT",
+  "author": {
+    "name": "FanoutRelay",
+    "url": "https://fanoutrelay.com"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.54.0"
+  }
+}

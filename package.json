@@ -1,0 +1,14 @@
+{
+  "name": "fanoutrelay-examples",
+  "version": "0.1.0",
+  "private": true,
+  "description": "FanoutRelay quickstart examples.",
+  "license": "MIT",
+  "author": {
+    "name": "FanoutRelay",
+    "url": "https://fanoutrelay.com"
+  },
+  "scripts": {
+    "test": "bash -n curl/quickstart.sh && node --check node/quickstart.mjs && python3 -m py_compile python/quickstart.py && npm test --prefix cloudflare-worker"
+  }
+}
